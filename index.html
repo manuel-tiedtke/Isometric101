@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isometric Inventory Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>Isometric Inventory Explorer</h1>
+      <p class="subtitle">A lightweight prototype inspired by Isoflow for visualizing inventory stacks.</p>
+    </div>
+    <div class="badge">Prototype</div>
+  </header>
+
+  <main class="layout">
+    <section class="canvas-panel">
+      <div class="toolbar">
+        <div class="legend">
+          <span class="legend-swatch compute"></span> Compute
+          <span class="legend-swatch storage"></span> Storage
+          <span class="legend-swatch network"></span> Network
+        </div>
+        <div class="hint">Hover tiles to inspect. Click items to pin details.</div>
+      </div>
+      <canvas id="iso-canvas" width="960" height="640"></canvas>
+      <div id="hud" class="hud"></div>
+    </section>
+
+    <aside class="sidebar" aria-label="Inventory list">
+      <h2>Items</h2>
+      <div id="item-list" class="item-list"></div>
+    </aside>
+  </main>
+
+  <template id="item-card">
+    <article class="item-card" data-category="">
+      <header>
+        <div class="title-row">
+          <div class="pill"></div>
+          <h3 class="name"></h3>
+        </div>
+        <p class="meta"></p>
+      </header>
+      <p class="description"></p>
+      <p class="footnote"></p>
+    </article>
+  </template>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
